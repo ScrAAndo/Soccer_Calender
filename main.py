@@ -53,7 +53,7 @@
 
 # AI CORRECTED
 # Beginner project to pull soccer games and times off the internet
-#Test
+# Test 2
 
 import requests
 from datetime import datetime, timedelta
